@@ -1,0 +1,4 @@
+interface:
+  display_name: "Game Engagement Design"
+  short_description: "Design puzzles players want to keep solving"
+  default_prompt: "Use $game-engagement-design to audit what makes my game worth playing again."
